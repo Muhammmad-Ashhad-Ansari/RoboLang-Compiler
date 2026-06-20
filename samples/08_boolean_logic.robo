@@ -1,0 +1,13 @@
+BOOL obstacle = TRUE;
+BOOL batteryLow = FALSE;
+NUM distance = 5;
+
+SENSE (obstacle == TRUE && batteryLow == FALSE) {
+    DISPLAY("Obstacle found but battery is fine");
+}
+
+SENSE (distance < 10 || batteryLow == TRUE) {
+    DISPLAY("Robot should slow down");
+} OTHERWISE {
+    DISPLAY("Robot can continue normally");
+}

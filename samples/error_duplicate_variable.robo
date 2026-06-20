@@ -1,0 +1,4 @@
+NUM speed = 10;
+NUM speed = 20;
+
+DISPLAY(speed);

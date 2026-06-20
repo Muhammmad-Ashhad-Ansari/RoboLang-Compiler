@@ -1,0 +1,3 @@
+NUM x = "wrong type";
+y = 20;
+BOT_OBJECT MissingBot rover = BUILD_BOT MissingBot();

@@ -1,0 +1,24 @@
+BOT_CLASS BaseBot {
+    OPEN_ACCESS NUM speed = 0;
+
+    ACTION VOID speak(TEXT message) {
+        DISPLAY("BaseBot says: " + message);
+    }
+}
+
+BOT_CLASS ScoutBot EXTENDS_BOT BaseBot {
+    OPEN_ACCESS NUM sensorRange = 30;
+
+    REDEFINE_ACTION ACTION VOID speak(TEXT message) {
+        DISPLAY("ScoutBot says: " + message);
+    }
+}
+
+BOT_OBJECT ScoutBot rover = BUILD_BOT ScoutBot();
+
+ACTION NUM add(NUM a, NUM b) {
+    SEND_BACK a + b;
+}
+
+DISPLAY("OOP declarations accepted");
+DISPLAY(add(7, 8));

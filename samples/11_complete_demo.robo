@@ -1,0 +1,43 @@
+BOT_CLASS ScoutBot {
+    PUBLIC NUM battery = 80;
+
+    ACTION NUM boost(NUM speed) {
+        SEND_BACK speed + 5;
+    }
+}
+
+BOT_CLASS RescueBot EXTENDS_BOT ScoutBot {
+    REDEFINE_ACTION NUM boost(NUM speed) {
+        SEND_BACK speed + 10;
+    }
+}
+
+BOT_OBJECT RescueBot bot = BUILD_BOT RescueBot();
+
+ACTION NUM calculateSpeed(NUM base, NUM bonus) {
+    SEND_BACK base + bonus;
+}
+
+NUM speed = calculateSpeed(10, 5);
+DECIMAL distance = 12.5;
+BOOL ready = TRUE;
+TEXT mission = "Rescue";
+
+DISPLAY("Mission = " + mission);
+DISPLAY("Speed = " + speed);
+DISPLAY("Distance = " + distance);
+
+SENSE (ready == TRUE && speed >= 15) {
+    MOVE FORWARD speed;
+    TURN RIGHT 90;
+} OTHERWISE {
+    STOP();
+}
+
+PATROL (NUM i = 0; i < 2; i = i + 1) {
+    DISPLAY("Patrol round " + i);
+}
+
+SET_SPEED(speed);
+WAIT 1;
+DISPLAY("Demo complete");

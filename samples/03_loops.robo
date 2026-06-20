@@ -1,0 +1,15 @@
+NUM count = 0;
+
+PATROL (count < 3) {
+    DISPLAY("PATROL step " + count);
+    count = count + 1;
+}
+
+CYCLE (NUM i = 1; i <= 3; i = i + 1) {
+    DISPLAY("CYCLE lap " + i);
+}
+
+EXECUTE {
+    DISPLAY("EXECUTE runs before UNTIL check");
+    count = count - 1;
+} UNTIL (count == 2);

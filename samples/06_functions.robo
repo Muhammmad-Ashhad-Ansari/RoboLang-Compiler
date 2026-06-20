@@ -1,0 +1,12 @@
+ACTION NUM add(NUM a, NUM b) {
+    NUM result = a + b;
+    SEND_BACK result;
+}
+
+ACTION TEXT status(TEXT name, NUM charge) {
+    SEND_BACK name + " battery is " + charge;
+}
+
+NUM total = add(12, 8);
+DISPLAY("Function result = " + total);
+DISPLAY(status("RoboOne", total));

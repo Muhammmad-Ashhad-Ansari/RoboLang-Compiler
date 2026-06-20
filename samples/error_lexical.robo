@@ -1,0 +1,3 @@
+NUM good = 10;
+TEXT broken = "missing closing quote;
+DISPLAY(good);

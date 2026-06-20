@@ -1,0 +1,7 @@
+NUM battery = 75;
+
+SENSE (battery >= 50) {
+    DISPLAY("Battery level is safe");
+} OTHERWISE {
+    DISPLAY("Battery level is low");
+}

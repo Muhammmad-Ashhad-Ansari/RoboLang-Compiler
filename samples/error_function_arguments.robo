@@ -1,0 +1,6 @@
+ACTION NUM add(NUM a, NUM b) {
+    SEND_BACK a + b;
+}
+
+NUM value = add(10);
+DISPLAY(value);

@@ -1,0 +1,5 @@
+BOT_CLASS ChildBot EXTENDS_BOT MissingParent {
+    PUBLIC NUM id = 1;
+}
+
+DISPLAY("This should not run because parent class is missing");

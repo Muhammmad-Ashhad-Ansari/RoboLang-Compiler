@@ -1,0 +1,5 @@
+DECIMAL leftWheel = 4.5;
+DECIMAL rightWheel = 5.5;
+DECIMAL averageSpeed = (leftWheel + rightWheel) / 2;
+
+DISPLAY("Average wheel speed = " + averageSpeed);

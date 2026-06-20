@@ -1,0 +1,4 @@
+NUM x = 10
+SENSE (x > 5 {
+    DISPLAY("missing semicolon and bracket");
+}

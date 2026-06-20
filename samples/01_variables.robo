@@ -1,0 +1,7 @@
+NUM x = 10;
+NUM y = 20;
+DECIMAL average = (x + y) / 2;
+TEXT label = "Total = ";
+
+DISPLAY(label + (x + y));
+DISPLAY("Average = " + average);

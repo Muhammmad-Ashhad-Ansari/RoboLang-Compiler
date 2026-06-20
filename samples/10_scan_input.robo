@@ -1,0 +1,2 @@
+TEXT name = SCAN();
+DISPLAY("Hello " + name);

@@ -1,0 +1,9 @@
+NUM distance = 10;
+NUM angle = 90;
+
+MOVE FORWARD distance;
+TURN LEFT angle;
+SET_SPEED(5);
+WAIT 2;
+MOVE BACK 3;
+STOP;
